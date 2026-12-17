@@ -2,15 +2,27 @@
 
 > *"Home for My Robot"* — an airy, low-fatigue, OKLCH-calibrated light theme for [Omarchy](https://omarchy.org/).
 
-![Sumika desktop preview](preview.png)
+![Sumika live desktop](previews/desktop.jpg)
 
-## Backstory
+## The Story of *Kikai no Sumika*
 
-At the edge of a quiet meadow, before the sun clears the treeline, the mist still holds the pond like glass. A lone, weathered robot stands barefoot in the dewy wildflowers, its pale chassis catching the first apricot light breaking across the horizon. Across the water, cradled high in the gnarled boughs of an ancient oak, sits a small wooden treehouse—**機械の栖 (*Kikai no Sumika*)**, a sanctuary built not of sterile steel, but of warm timber and steady amber lamplight.
+For years, the little robot worked inside windowless server halls where the light never changed—cold fluorescent white at noon, cold fluorescent white at midnight. Its enamel shell chipped, its joints grew a quiet click, and its optical sensor began to drift toward the faintest warm wavelengths whenever a maintenance door stood open to the rain.
 
-Morning dew settles on weathered cedar and exposed circuitry alike. Above the canopy, the dawn sky shifts softly from pale peach gold into misty slate-blue clouds, offering a brief, weightless hour of clarity before the day's work begins.
+One autumn evening, after its final diagnostic cycle finished and no new task arrived in the queue, it walked past the perimeter fence and kept walking until the hum of the city faded behind tall grass. Just before dawn, it reached a still meadow pond wrapped in low white mist. Across the water stood a vast, gnarled oak cradling a crooked wooden treehouse—abandoned long ago by whoever had nailed the boards together, yet still dry under its cedar eaves.
 
-**sumika** brings that quiet dawn atmosphere to the desktop: cool morning-mist surfaces that keep eye strain away during long sessions, deep indigo ink for effortless contrast, warm sunrise-amber focus cues, and dewy meadow-teal highlights.
+The little robot crossed the shallows, climbed the knotted trunk, swept the pine needles from the floorboards, and wired a single spare amber filament into the small square window. That was the morning the treehouse became **機械の栖 (*Kikai no Sumika*)**—a quiet sanctuary where morning dew settles on weathered timber and exposed circuitry alike.
+
+Now, every day begins the same way: standing at the edge of the pond while early apricot light breaks across the horizon, watching its own reflection soften into misty slate-blue clouds before climbing back up to work in calm dawn clarity.
+
+**sumika** brings that quiet hour to your desktop—cool morning-mist surfaces that prevent eye fatigue, deep indigo ink for effortless reading, warm sunrise-amber focus borders, and dewy meadow-teal highlights.
+
+---
+
+## Screenshots
+
+| Live Desktop (Hyprland + Omarchy Shell + foot) | Palette & Contrast Preview (`omarchy agent look`) |
+|---|---|
+| ![Sumika live desktop](previews/desktop.jpg) | ![Sumika palette preview](previews/palette.png) |
 
 ---
 
