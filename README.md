@@ -24,6 +24,12 @@ Now every day starts the same way. The little robot stands by the water while ea
 |---|---|
 | ![Sumika live desktop](previews/desktop.jpg) | ![Sumika palette preview](previews/palette.png) |
 
+### Boot and theme-switch intro
+
+Omarchy 4.5 and newer play [`backgrounds/intros/1-treehome.mp4`](backgrounds/intros/1-treehome.mp4) automatically at login or when you switch to **sumika**. Morning mist drifts over the pond and clears into the static wallpaper. Select the preview below for the full 2560x1440 video.
+
+[![Sumika dawn-mist intro preview](previews/intro-treehome.webp)](backgrounds/intros/1-treehome.mp4)
+
 ---
 
 ## Installation and activation
@@ -169,7 +175,8 @@ This theme targets Omarchy 4.x and contains no executable install code.
 - `extras/ghostty/Sumika`: Standalone light teal Ghostty theme based on the 0xWulf canonical teal palette.
 - `light.mode`: Light-mode marker file for older Omarchy versions.
 - `backgrounds/1-treehome.jpg`: Bundled 2720x1530 dawn treehouse wallpaper.
-- `preview.png` and `previews/`: Live desktop and palette preview images.
+- `backgrounds/intros/1-treehome.mp4`: 5.2-second dawn-mist boot and theme-switch intro (2560x1440, 24 fps, H.264).
+- `preview.png` and `previews/`: Live desktop, palette, and animated WebP intro previews.
 
 ---
 
