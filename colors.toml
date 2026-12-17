@@ -1,0 +1,42 @@
+# Sumika (機械の栖 — Kikai no Sumika, "Home for My Robot")
+# Airy dawn-mist light theme calibrated in OKLCH from treehome.jpg:
+# early sunrise apricot, misty meadow sky, weathered timber, and dewy teal.
+mode = "light"
+
+accent = "#c26a18"
+selection = "#fdf2e2"
+selection_foreground = "#1e2538"
+muted = "#5c677d"
+
+# Active border: subtle dual gradient from Sunrise Gold to Misty Cyan/Teal.
+hyprland_active_border = "rgba(e28743ee) rgba(4a90a4ee) 45deg"
+hyprland_inactive_border = "rgba(cbd5e1cc)"
+
+background = "#f3f5fa"
+dark_background = "#e4e8f0"
+darker_background = "#d8dee9"
+lighter_background = "#f8f9fb"
+
+foreground = "#1e2538"
+dark_foreground = "#5c677d"
+light_foreground = "#2b3346"
+bright_foreground = "#121726"
+
+red = "#c94a65"
+yellow = "#b45309"
+orange = "#c26a18"
+green = "#2b7a6c"
+cyan = "#0d9488"
+blue = "#2563eb"
+magenta = "#9333ea"
+brown = "#8a4b1f"
+
+bright_red = "#e05a79"
+bright_yellow = "#d97706"
+bright_green = "#3d9e8d"
+bright_cyan = "#14b8a6"
+bright_blue = "#3b82f6"
+bright_magenta = "#a855f7"
+
+# Dewy teal accent for Omarchy app icon marks.
+icon_mark = "#0d9488"

@@ -1,0 +1,133 @@
+# Sumika (機械の栖) — Omarchy Shell surface tokens
+# Frosted dawn-mist top bar, warm sunrise-gold focus accents,
+# dewy teal interactive highlights, and translucent light-glass notifications.
+
+[bar]
+background = "#edeff4"
+background-alpha = 0.85
+text = "#1e2538"
+active = "#d97706"
+scale-with-font = true
+size-horizontal = 26
+size-vertical = 28
+
+[hyprland]
+active-border = "rgba(e28743ee) rgba(4a90a4ee) 45deg"
+active-border-foreground = "#e28743"
+
+[controls]
+normal-color = "#1e2538"
+normal-fill-alpha = 0.04
+normal-border = "#5c677d"
+normal-border-width = 1
+normal-border-alpha = 0.35
+hover-cursor-color = "#0d9488"
+hover-cursor-fill-alpha = 0.10
+hover-cursor-border = "#0d9488"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.40
+focus-color = "#c26a18"
+focus-fill-alpha = 0.12
+focus-border = "#d97706"
+focus-border-width = 1
+focus-border-alpha = 0.70
+selected-color = "#c26a18"
+selected-fill-alpha = 0.16
+selected-border = "#e28743"
+selected-border-width = 1
+selected-border-alpha = 0.55
+pressed-fill-alpha = 0.22
+selection-fill-alpha = 0.35
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background = "#f3f5fa"
+background-alpha = 0.94
+text = "#1e2538"
+border = "hyprland.active-border"
+border-alpha = 1.0
+border-width = 1
+
+[tooltip]
+background = "#f8f9fb"
+background-alpha = 0.96
+text = "#1e2538"
+border = "#cbd5e1"
+border-alpha = 1.0
+
+[notifications]
+background = "#f3f5fa"
+background-alpha = 0.92
+text = "#1e2538"
+border = "#f59e0b"
+border-alpha = 0.95
+border-width = 2
+countdown = "#d97706"
+
+[launcher]
+background = "#f3f5fa"
+background-alpha = 0.94
+text = "#1e2538"
+border = "#e28743"
+border-alpha = 0.90
+scrim = "#1e2538"
+scrim-alpha = 0.20
+selected-background = "#fdf2e2"
+selected-background-alpha = 1.0
+selected-text = "#1e2538"
+selected-border = "#eab308"
+selected-border-alpha = 0.80
+
+[menu]
+background = "#f3f5fa"
+background-alpha = 0.95
+text = "#1e2538"
+border = "#cbd5e1"
+border-alpha = 1.0
+scrim = "#1e2538"
+scrim-alpha = 0.20
+selected-background = "#fdf2e2"
+selected-background-alpha = 1.0
+selected-text = "#c26a18"
+selected-border = "#e28743"
+selected-border-alpha = 0.70
+
+[polkit]
+background = "#f3f5fa"
+background-alpha = 0.96
+text = "#1e2538"
+text-error = "#c94a65"
+border = "hyprland.active-border"
+border-error = "#c94a65"
+border-alpha = 1.0
+scrim = "#1e2538"
+scrim-alpha = 0.25
+accent = "#c26a18"
+
+[lock]
+background = "#f3f5fa"
+background-alpha = 0.88
+text = "#1e2538"
+placeholder = "#5c677d"
+text-error = "#c94a65"
+border = "hyprland.active-border"
+border-active = "#e28743"
+border-error = "#c94a65"
+border-alpha = 1.0
+selection = "#e28743"
+selection-alpha = 0.35
+
+[image-picker]
+scrim = "#1e2538"
+scrim-alpha = 0.30
+text = "#1e2538"
+selected-border = "#e28743"
+selected-border-alpha = 1.0
+unselected-border = "#5c677d"
+unselected-border-alpha = 0.35
