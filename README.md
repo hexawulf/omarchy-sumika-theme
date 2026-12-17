@@ -1,45 +1,45 @@
-# sumika — 機械の栖 (*Kikai no Sumika*)
+# sumika: 機械の栖 (*Kikai no Sumika*)
 
-> *"Home for My Robot"* — an airy, low-fatigue, OKLCH-calibrated light theme for [Omarchy](https://omarchy.org/).
+> "Home for My Robot." A light desktop theme for [Omarchy](https://omarchy.org/), tuned in OKLCH for low eye strain.
 
 ![Sumika live desktop](previews/desktop.jpg)
 
-## The Story of *Kikai no Sumika*
+## The story of *Kikai no Sumika*
 
-For years, the little robot worked inside windowless server halls where the light never changed—cold fluorescent white at noon, cold fluorescent white at midnight. Its enamel shell chipped, its joints grew a quiet click, and its optical sensor began to drift toward the faintest warm wavelengths whenever a maintenance door stood open to the rain.
+For years, the little robot worked in windowless server halls. The light never changed: cold fluorescent white at noon, cold fluorescent white at midnight. Its enamel shell chipped, and its joints grew a quiet click. Whenever a maintenance door stood open to the rain, its optical sensor drifted toward the faint warm light outside.
 
-One autumn evening, after its final diagnostic cycle finished and no new task arrived in the queue, it walked past the perimeter fence and kept walking until the hum of the city faded behind tall grass. Just before dawn, it reached a still meadow pond wrapped in low white mist. Across the water stood a vast, gnarled oak cradling a crooked wooden treehouse—abandoned long ago by whoever had nailed the boards together, yet still dry under its cedar eaves.
+One autumn evening, its last diagnostic cycle finished and no new task arrived. It walked past the fence and kept going until the city hum faded behind tall grass. Just before dawn, it reached a still meadow pond under low white mist. Across the water stood a wide oak with a crooked wooden treehouse in its branches. Someone built the house years ago and left it behind, but the cedar roof still kept the rain out.
 
-The little robot crossed the shallows, climbed the knotted trunk, swept the pine needles from the floorboards, and wired a single spare amber filament into the small square window. That was the morning the treehouse became **機械の栖 (*Kikai no Sumika*)**—a quiet sanctuary where morning dew settles on weathered timber and exposed circuitry alike.
+The little robot crossed the shallows and climbed the trunk. It swept pine needles off the floorboards and wired a spare amber bulb into the small square window. That morning, the treehouse became **機械の栖 (*Kikai no Sumika*)**. Morning dew settles on old timber and exposed metal alike.
 
-Now, every day begins the same way: standing at the edge of the pond while early apricot light breaks across the horizon, watching its own reflection soften into misty slate-blue clouds before climbing back up to work in calm dawn clarity.
+Now every day starts the same way. The little robot stands by the water while early apricot light breaks over the trees. It watches its reflection soften into slate-blue morning clouds, then climbs up to work in calm dawn light.
 
-**sumika** brings that quiet hour to your desktop—cool morning-mist surfaces that prevent eye fatigue, deep indigo ink for effortless reading, warm sunrise-amber focus borders, and dewy meadow-teal highlights.
+**sumika** brings that morning palette to your desktop. It pairs cool mist surfaces with dark indigo text, warm sunrise borders, and meadow-teal accents.
 
 ---
 
 ## Screenshots
 
-| Live Desktop (Hyprland + Omarchy Shell + foot) | Palette & Contrast Preview (`omarchy agent look`) |
+| Live desktop (Hyprland, Omarchy Shell, foot) | Palette and contrast preview (`omarchy agent look`) |
 |---|---|
 | ![Sumika live desktop](previews/desktop.jpg) | ![Sumika palette preview](previews/palette.png) |
 
 ---
 
-## Installation & Activation
+## Installation and activation
 
-### Via Omarchy CLI (Recommended)
+### Omarchy CLI (recommended)
 
 ```bash
 omarchy theme install https://github.com/hexawulf/omarchy-sumika-theme.git
 omarchy theme set sumika
 ```
 
-Or via the Omarchy menu: **Install → Style → Theme**, paste the repository URL, then select **Sumika** under **Style → Theme** (`Super + Ctrl + Shift + Space`).
+You can also install from the Omarchy menu. Open **Install > Style > Theme**, paste the repository URL, and pick **Sumika** under **Style > Theme** (`Super + Ctrl + Shift + Space`).
 
-### Optional Hyprland Window Metrics
+### Optional Hyprland window metrics
 
-Omarchy's `omarchy theme install` intentionally ignores `.lua` files from cloned repositories for security, applying window border colors automatically from `colors.toml`. To pair **sumika** with its intended organic rounded corners, airy spacing, and diffused active window shadow, add the following to `~/.config/hypr/looknfeel.lua`:
+For security, `omarchy theme install` ignores `.lua` files from cloned repositories. Omarchy still applies active and inactive window border colors from `colors.toml`. To add rounded corners, wider gaps, and soft window shadows, put this block in `~/.config/hypr/looknfeel.lua`:
 
 ```lua
 hl.config({
@@ -68,11 +68,51 @@ hyprctl reload && hyprctl configerrors
 
 ---
 
-## Palette Reference (OKLCH & Hex)
+## Ghostty light teal theme (extra)
 
-Every surface, ink, and chromatic token is calibrated in **OKLCH** perceptual color space against the dawn sky, morning mist, sunlit horizon, and meadow foliage of `backgrounds/1-treehome.jpg`. Body ink (`#1e2538`) achieves **13.98:1** WCAG contrast on the primary mist surface (`#f3f5fa`), and muted text (`#5c677d`) clears **5.22:1**.
+This repository includes an optional standalone Ghostty theme at [`extras/ghostty/Sumika`](extras/ghostty/Sumika).
 
-### Base, Surfaces & Borders
+It lives under `extras/ghostty/` rather than the repository root because `omarchy theme install` strips top-level terminal configs and generates `ghostty.conf` from `colors.toml`. That path avoids install warnings and lets you opt in when you want a teal-tinted Ghostty palette alongside the desktop theme.
+
+The Ghostty theme uses the 0xWulf canonical teal palette (`#14B8A6`, `#0D9488`, `#0F766E`, `#99F6E4`, `#134E4A`) paired with Sumika's dawn accents on a soft teal-mist canvas (`#ECF6F5`).
+
+### Install the Ghostty theme
+
+```bash
+mkdir -p ~/.config/ghostty/themes
+cp ~/.config/omarchy/themes/sumika/extras/ghostty/Sumika ~/.config/ghostty/themes/Sumika
+```
+
+Then select it in `~/.config/ghostty/config`:
+
+```ini
+theme = Sumika
+```
+
+If your `~/.config/ghostty/config` loads Omarchy dynamic terminal theming, comment out the `config-file = ?"~/.local/state/omarchy/current/theme/ghostty.conf"` line so your static theme wins.
+
+### Ghostty light teal highlights
+
+| Key | Role | Hex | OKLCH | Contrast on `#ECF6F5` |
+|---|---|---|---|---|
+| `background` | Light teal dawn mist | `#ECF6F5` | `oklch(0.965 0.0107 189.8)` | 1.00:1 |
+| `foreground` | Deep slate-teal ink | `#132428` | `oklch(0.247 0.0239 214.3)` | 14.55:1 |
+| `cursor-color` | Canonical light-mode primary teal (`teal-600`) | `#0D9488` | `oklch(0.600 0.1038 184.7)` | 3.40:1 |
+| `cursor-text` | Pale mist cursor glyph (`teal-50`) | `#F0FDFA` | `oklch(0.984 0.0142 180.7)` | 1.06:1 |
+| `selection-background` | Canonical light selection (`teal-200`) | `#99F6E4` | `oklch(0.910 0.0927 180.4)` | 1.14:1 |
+| `palette = 6` | Deep teal cyan (`teal-700`) | `#0F766E` | `oklch(0.511 0.0861 186.4)` | 4.97:1 |
+| `palette = 8` | Bright black (`teal-900`) | `#134E4A` | `oklch(0.386 0.0590 188.4)` | 8.60:1 |
+| `palette = 14` | Bright cyan (`teal-600`) | `#0D9488` | `oklch(0.600 0.1038 184.7)` | 3.40:1 |
+
+Every normal ANSI ink (slots `0` through `7`) clears WCAG AA (4.5:1) on `#ECF6F5`. Selected text (`#132428` on `#99F6E4`) reaches 12.71:1 contrast.
+
+---
+
+## Palette reference (OKLCH and hex)
+
+We calibrated every surface, ink, and accent in OKLCH against `backgrounds/1-treehome.jpg`. Primary text (`#1e2538`) reaches 13.98:1 WCAG contrast on the main background (`#f3f5fa`), and muted text (`#5c677d`) clears 5.22:1.
+
+### Base, surfaces, and borders
 
 | Token | Role | Hex | OKLCH |
 |---|---|---|---|
@@ -80,12 +120,12 @@ Every surface, ink, and chromatic token is calibrated in **OKLCH** perceptual co
 | `bar.background` | Frosted top bar (`0.85` alpha in `shell.toml`) | `#edeff4` | `oklch(0.953 0.0068 264.5)` |
 | `lighter_background` | Elevated cards, tooltips, inputs | `#f8f9fb` | `oklch(0.982 0.0029 264.5)` |
 | `dark_background` | Secondary / unfocused window surface | `#e4e8f0` | `oklch(0.930 0.0116 264.5)` |
-| `darker_background` | Recessed tracks & deeper mist | `#d8dee9` | `oklch(0.899 0.0164 262.7)` |
+| `darker_background` | Recessed tracks and deeper mist | `#d8dee9` | `oklch(0.899 0.0164 262.7)` |
 | `selection` | Active / selected highlight (warm apricot) | `#fdf2e2` | `oklch(0.965 0.0242 77.5)` |
-| `hyprland_active_border` | Active border gradient (Sunrise Gold → Misty Teal) | `#e28743` → `#4a90a4` | `oklch(0.715 0.1302 54.4)` → `oklch(0.619 0.0725 215.7)` |
+| `hyprland_active_border` | Active border gradient (Sunrise Gold to Misty Teal) | `#e28743` to `#4a90a4` | `oklch(0.715 0.1302 54.4)` to `oklch(0.619 0.0725 215.7)` |
 | `hyprland_inactive_border` | Inactive border (soft misty slate) | `#cbd5e1` | `oklch(0.869 0.0198 252.9)` |
 
-### Typography & Accents
+### Typography and accents
 
 | Token | Role | Hex | OKLCH | Contrast on `background` |
 |---|---|---|---|---|
@@ -96,7 +136,7 @@ Every surface, ink, and chromatic token is calibrated in **OKLCH** perceptual co
 | `accent` / `orange` | Primary accent (warm amber-orange) | `#c26a18` | `oklch(0.613 0.1409 56.4)` | 3.59:1 |
 | `icon_mark` | App icon accent (mist teal) | `#0d9488` | `oklch(0.600 0.1038 184.7)` | 3.43:1 |
 
-### Terminal ANSI 16-Color Scheme
+### Terminal ANSI 16-color scheme
 
 | Slot | Name | Hex | OKLCH |
 |---|---|---|---|
@@ -119,20 +159,21 @@ Every surface, ink, and chromatic token is calibrated in **OKLCH** perceptual co
 
 ---
 
-## What This Theme Ships
+## Files in this repository
 
-Designed cleanly for **Omarchy 4.x**'s semantic template engine—nothing in this repository executes code on install:
+This theme targets Omarchy 4.x and contains no executable install code.
 
-- `colors.toml` — Complete semantic light palette (`mode = "light"`), automatically generating themed configs for **Hyprland** (borders), **foot**, **Ghostty**, **Alacritty**, **Kitty**, **Neovim**, **Helix**, **VS Code**, **Obsidian**, **Qt**, **GTK**, **Chromium**, and **Claude/Pi** via Omarchy's built-in templates.
-- `shell.toml` — Bespoke Omarchy Shell surface overrides: frosted glass top bar (`0.85` alpha), warm sunrise-gold launcher focus border and apricot selection, dewy teal hover highlights, and translucent light-glass notifications with amber borders (`#f59e0b`).
-- `btop.theme` — Custom light-sky system monitor palette mapping CPU, memory, network, and disk graphs to dawn sky blues, sunrise golds, and dewy meadow greens.
-- `light.mode` — Light-mode marker file for compatibility across Omarchy versions.
-- `backgrounds/1-treehome.jpg` — Bundled 2720×1530 dawn treehouse wallpaper.
-- `preview.png` — Rendered desktop preview.
+- `colors.toml`: Complete light palette (`mode = "light"`). Omarchy templates generate configs for Hyprland borders, foot, Ghostty, Alacritty, Kitty, Neovim, Helix, VS Code, Obsidian, Qt, GTK, Chromium, and Claude/Pi from this file.
+- `shell.toml`: Omarchy Shell surface overrides for the frosted top bar (`0.85` alpha), launcher focus border, apricot selection tint, teal hover highlights, and amber-bordered notifications (`#f59e0b`).
+- `btop.theme`: Light system monitor palette with dawn sky blues, sunrise golds, and meadow greens for CPU, memory, network, and disk graphs.
+- `extras/ghostty/Sumika`: Standalone light teal Ghostty theme based on the 0xWulf canonical teal palette.
+- `light.mode`: Light-mode marker file for older Omarchy versions.
+- `backgrounds/1-treehome.jpg`: Bundled 2720x1530 dawn treehouse wallpaper.
+- `preview.png` and `previews/`: Live desktop and palette preview images.
 
 ---
 
-## Author & License
+## Author and license
 
-Created by **Erling Wulf Weinreich (0xWulf)** · `dev@0xwulf.dev`  
+Created by **Erling Wulf Weinreich (0xWulf)** (`dev@0xwulf.dev`).  
 Licensed under the [MIT License](LICENSE).
