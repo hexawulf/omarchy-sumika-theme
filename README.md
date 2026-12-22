@@ -170,7 +170,7 @@ We calibrated every surface, ink, and accent in OKLCH against `backgrounds/1-tre
 | `bright_foreground` | High-emphasis ink | `#121726` | `oklch(0.208 0.0309 269.5)` | 16.37:1 |
 | `light_foreground` | Secondary body ink | `#2b3346` | `oklch(0.322 0.0358 266.7)` | 11.57:1 |
 | `muted` / `dark_foreground` | Muted labels, comments, metadata | `#5c677d` | `oklch(0.513 0.0375 264.2)` | 5.22:1 |
-| `accent` / `orange` | Primary accent (warm amber-orange) | `#c26a18` | `oklch(0.613 0.1409 56.4)` | 3.59:1 |
+| `accent` / `orange` | Primary accent (deep sunrise orange) | `#ac5a01` | `oklch(0.555 0.1345 56.5)` | 4.57:1 |
 | `icon_mark` | App icon accent (mist teal) | `#0d9488` | `oklch(0.600 0.1038 184.7)` | 3.43:1 |
 
 ### Terminal ANSI 16-color scheme

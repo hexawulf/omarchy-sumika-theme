@@ -26,12 +26,12 @@ hover-cursor-fill-alpha = 0.10
 hover-cursor-border = "#0d9488"
 hover-cursor-border-width = 1
 hover-cursor-border-alpha = 0.40
-focus-color = "#c26a18"
+focus-color = "#ac5a01"
 focus-fill-alpha = 0.12
 focus-border = "#d97706"
 focus-border-width = 1
 focus-border-alpha = 0.70
-selected-color = "#c26a18"
+selected-color = "#ac5a01"
 selected-fill-alpha = 0.16
 selected-border = "#e28743"
 selected-border-width = 1
@@ -94,7 +94,7 @@ scrim = "#1e2538"
 scrim-alpha = 0.20
 selected-background = "#fdf2e2"
 selected-background-alpha = 1.0
-selected-text = "#c26a18"
+selected-text = "#ac5a01"
 selected-border = "#e28743"
 selected-border-alpha = 0.70
 
@@ -108,7 +108,7 @@ border-error = "#c94a65"
 border-alpha = 1.0
 scrim = "#1e2538"
 scrim-alpha = 0.25
-accent = "#c26a18"
+accent = "#ac5a01"
 
 [lock]
 background = "#f3f5fa"

@@ -3,7 +3,7 @@
 # early sunrise apricot, misty meadow sky, weathered timber, and dewy teal.
 mode = "light"
 
-accent = "#c26a18"
+accent = "#ac5a01"
 selection = "#fdf2e2"
 selection_foreground = "#1e2538"
 muted = "#5c677d"
@@ -24,7 +24,7 @@ bright_foreground = "#121726"
 
 red = "#c94a65"
 yellow = "#b45309"
-orange = "#c26a18"
+orange = "#ac5a01"
 green = "#2b7a6c"
 cyan = "#0d9488"
 blue = "#2563eb"
