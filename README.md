@@ -20,7 +20,7 @@ Now every day starts the same way. The little robot stands by the water while ea
 
 ## Screenshots
 
-| Live desktop (Hyprland, Omarchy Shell, foot) | Palette and contrast preview (`omarchy agent look`) |
+| Live desktop (Neovim, btop, and the Sumika Fastfetch theme in Ghostty) | Palette and contrast preview (`omarchy agent look`) |
 |---|---|
 | ![Sumika live desktop](previews/desktop.jpg) | ![Sumika palette preview](previews/palette.png) |
 
@@ -114,6 +114,37 @@ Every normal ANSI ink (slots `0` through `7`) clears WCAG AA (4.5:1) on `#ECF6F5
 
 ---
 
+## Fastfetch theme (extra)
+
+[`extras/fastfetch/`](extras/fastfetch) holds a custom [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout with true-color pixel art. It shows the little robot, the sunrise, the lit treehouse, and the pond. The text colors match the Ghostty theme above.
+
+### Install the Fastfetch theme
+
+An install from the Omarchy Marketplace can leave out the `extras/` folder, so clone the repository first:
+
+```bash
+git clone https://github.com/hexawulf/omarchy-sumika-theme.git
+mkdir -p ~/.config/fastfetch/themes/sumika
+cp omarchy-sumika-theme/extras/fastfetch/{config.jsonc,logo.txt} ~/.config/fastfetch/themes/sumika/
+```
+
+Show it once without changing your setup:
+
+```bash
+fastfetch -c ~/.config/fastfetch/themes/sumika/config.jsonc
+```
+
+To make it the default, back up your current config and link the new one:
+
+```bash
+[ -e ~/.config/fastfetch/config.jsonc ] && mv ~/.config/fastfetch/config.jsonc ~/.config/fastfetch/config.jsonc.bak
+ln -s ~/.config/fastfetch/themes/sumika/config.jsonc ~/.config/fastfetch/config.jsonc
+```
+
+If you already use the Fastfetch hook from [Frost Echo](https://github.com/hexawulf/omarchy-frost-echo), skip the last step. The hook finds the Sumika files and switches to them when you select the theme.
+
+---
+
 ## Palette reference (OKLCH and hex)
 
 We calibrated every surface, ink, and accent in OKLCH against `backgrounds/1-treehome.jpg`. Primary text (`#1e2538`) reaches 13.98:1 WCAG contrast on the main background (`#f3f5fa`), and muted text (`#5c677d`) clears 5.22:1.
@@ -173,6 +204,7 @@ This theme targets Omarchy 4.x and contains no executable install code.
 - `shell.toml`: Omarchy Shell surface overrides for the frosted top bar (`0.85` alpha), launcher focus border, apricot selection tint, teal hover highlights, and amber-bordered notifications (`#f59e0b`).
 - `btop.theme`: Light system monitor palette with dawn sky blues, sunrise golds, and meadow greens for CPU, memory, network, and disk graphs.
 - `extras/ghostty/Sumika`: Standalone light teal Ghostty theme based on the 0xWulf canonical teal palette.
+- `extras/fastfetch/`: Fastfetch layout (`config.jsonc`) and robot-and-treehouse pixel art (`logo.txt`).
 - `light.mode`: Light-mode marker file for older Omarchy versions.
 - `backgrounds/1-treehome.jpg`: Bundled 2720x1530 dawn treehouse wallpaper.
 - `backgrounds/intros/1-treehome.mp4`: 5.2-second dawn-mist boot and theme-switch intro (2560x1440, 24 fps, H.264).
