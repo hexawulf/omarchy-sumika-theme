@@ -29,12 +29,12 @@ theme[graph_text]="#2b3346"
 theme[meter_bg]="#e4e8f0"
 
 # Misc colors for processes box
-theme[proc_misc]="#0d9488"
+theme[proc_misc]="#037a8f"
 
 # CPU, Memory, Network, Proc box outline colors
 theme[cpu_box]="#2563eb"
 theme[mem_box]="#2b7a6c"
-theme[net_box]="#0d9488"
+theme[net_box]="#037a8f"
 theme[proc_box]="#c26a18"
 
 # Box divider line and small boxes line color
@@ -42,46 +42,46 @@ theme[div_line]="#cbd5e1"
 
 # Temperature graph color (Dewy Sage -> Sunrise Gold -> Morning Blush)
 theme[temp_start]="#2b7a6c"
-theme[temp_mid]="#d97706"
-theme[temp_end]="#c94a65"
+theme[temp_mid]="#d47402"
+theme[temp_end]="#c1425e"
 
 # CPU graph colors (Mist Teal -> Sky Dawn Blue -> Sunrise Gold)
-theme[cpu_start]="#0d9488"
+theme[cpu_start]="#037a8f"
 theme[cpu_mid]="#2563eb"
-theme[cpu_end]="#d97706"
+theme[cpu_end]="#d47402"
 
 # Mem/Disk free meter (Dewy Meadow Sage -> Mist Teal -> Sky Blue)
 theme[free_start]="#2b7a6c"
-theme[free_mid]="#0d9488"
+theme[free_mid]="#037a8f"
 theme[free_end]="#3b82f6"
 
 # Mem/Disk cached meter (Sky Dawn Blue -> Mist Teal -> Heather Violet)
 theme[cached_start]="#2563eb"
-theme[cached_mid]="#0d9488"
+theme[cached_mid]="#037a8f"
 theme[cached_end]="#9333ea"
 
 # Mem/Disk available meter (Sunrise Gold -> Warm Amber -> Morning Blush)
-theme[available_start]="#d97706"
+theme[available_start]="#d47402"
 theme[available_mid]="#c26a18"
-theme[available_end]="#c94a65"
+theme[available_end]="#c1425e"
 
 # Mem/Disk used meter (Dewy Sage -> Sunrise Gold -> Warm Amber)
 theme[used_start]="#2b7a6c"
-theme[used_mid]="#d97706"
+theme[used_mid]="#d47402"
 theme[used_end]="#b45309"
 
 # Download graph colors (Mist Teal -> Sky Dawn Blue -> Heather Violet)
-theme[download_start]="#0d9488"
+theme[download_start]="#037a8f"
 theme[download_mid]="#2563eb"
 theme[download_end]="#9333ea"
 
 # Upload graph colors (Dewy Meadow Sage -> Sunrise Gold -> Morning Blush)
 theme[upload_start]="#2b7a6c"
-theme[upload_mid]="#d97706"
-theme[upload_end]="#c94a65"
+theme[upload_mid]="#d47402"
+theme[upload_end]="#c1425e"
 
 # Process box color gradient for threads, mem and cpu usage
-theme[process_start]="#0d9488"
+theme[process_start]="#037a8f"
 theme[process_mid]="#2563eb"
 theme[process_end]="#c26a18"
 

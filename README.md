@@ -179,18 +179,18 @@ We calibrated every surface, ink, and accent in OKLCH against `backgrounds/1-tre
 |---|---|---|---|
 | Black (`0`) | Deep slate | `#2b3346` | `oklch(0.322 0.0358 266.7)` |
 | Bright Black (`8`) | Misty slate | `#5c677d` | `oklch(0.513 0.0375 264.2)` |
-| Red (`1`) | Morning blush | `#c94a65` | `oklch(0.588 0.1620 10.7)` |
+| Red (`1`) | Morning blush | `#c1425e` | `oklch(0.564 0.1626 10.8)` |
 | Bright Red (`9`) | Warm rose | `#e05a79` | `oklch(0.648 0.1685 8.9)` |
 | Green (`2`) | Dewy meadow sage | `#2b7a6c` | `oklch(0.527 0.0796 179.2)` |
-| Bright Green (`10`) | Bright sage | `#3d9e8d` | `oklch(0.637 0.0941 179.6)` |
+| Bright Green (`10`) | Bright sage | `#3a9c8b` | `oklch(0.631 0.0945 179.6)` |
 | Yellow (`3`) | Warm sunrise gold | `#b45309` | `oklch(0.555 0.1455 49.0)` |
-| Bright Yellow (`11`) | Golden amber | `#d97706` | `oklch(0.666 0.1574 58.3)` |
+| Bright Yellow (`11`) | Golden amber | `#d47402` | `oklch(0.654 0.1552 58.5)` |
 | Blue (`4`) | Sky dawn blue | `#2563eb` | `oklch(0.546 0.2152 262.9)` |
 | Bright Blue (`12`) | Clear sky blue | `#3b82f6` | `oklch(0.623 0.1880 259.8)` |
 | Magenta (`5`) | Dusky heather violet | `#9333ea` | `oklch(0.558 0.2525 302.3)` |
 | Bright Magenta (`13`) | Soft heather | `#a855f7` | `oklch(0.627 0.2325 303.9)` |
-| Cyan (`6`) | Mist teal | `#0d9488` | `oklch(0.600 0.1038 184.7)` |
-| Bright Cyan (`14`) | Bright mist teal | `#14b8a6` | `oklch(0.704 0.1230 182.5)` |
+| Cyan (`6`) | Misty cyan | `#037a8f` | `oklch(0.534 0.0939 215.4)` |
+| Bright Cyan (`14`) | Bright misty cyan | `#0399ae` | `oklch(0.627 0.1087 211.8)` |
 | White (`7`) | Morning cloud | `#f8fafc` | `oklch(0.984 0.0035 247.9)` |
 | Bright White (`15`) | Pure dawn | `#ffffff` | `oklch(1.000 0.0000 0.0)` |
 
