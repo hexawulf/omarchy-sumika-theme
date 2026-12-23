@@ -2,6 +2,8 @@
 
 > "Home for My Robot." A light desktop theme for [Omarchy](https://omarchy.org/), tuned in OKLCH for low eye strain.
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/sumika)
+
 ![Sumika live desktop](previews/desktop.jpg)
 
 ## The story of *Kikai no Sumika*
