@@ -26,9 +26,11 @@ Now every day starts the same way. The little robot stands by the water while ea
 
 ### Boot and theme-switch intro
 
-Omarchy 4.5 and newer play [`backgrounds/intros/1-treehome.mp4`](backgrounds/intros/1-treehome.mp4) automatically at login or when you switch to **sumika**. Morning mist drifts over the pond and clears into the static wallpaper. Select the preview below for the full 2560x1440 video.
+The looping preview below shows the intro made for this theme. Morning mist drifts over the pond and clears into the static wallpaper.
 
-[![Sumika dawn-mist intro preview](previews/intro-treehome.webp)](backgrounds/intros/1-treehome.mp4)
+The repository does not include the full video. Omarchy 4.5 and newer can play an intro at login and when you switch themes. To use your own clip, save it as `backgrounds/intros/1-treehome.mp4` in the theme folder.
+
+![Sumika dawn-mist intro preview](previews/intro-treehome.webp)
 
 ---
 
@@ -203,11 +205,11 @@ This theme targets Omarchy 4.x and contains no executable install code.
 - `colors.toml`: Complete light palette (`mode = "light"`). Omarchy templates generate configs for Hyprland borders, foot, Ghostty, Alacritty, Kitty, Neovim, Helix, VS Code, Obsidian, Qt, GTK, Chromium, and Claude/Pi from this file.
 - `shell.toml`: Omarchy Shell surface overrides for the frosted top bar (`0.85` alpha), launcher focus border, apricot selection tint, teal hover highlights, and amber-bordered notifications (`#f59e0b`).
 - `btop.theme`: Light system monitor palette with dawn sky blues, sunrise golds, and meadow greens for CPU, memory, network, and disk graphs.
+- `chromium.theme`: Browser frame color that matches the top bar.
 - `extras/ghostty/Sumika`: Standalone light teal Ghostty theme based on the 0xWulf canonical teal palette.
 - `extras/fastfetch/`: Fastfetch layout (`config.jsonc`) and robot-and-treehouse pixel art (`logo.txt`).
 - `light.mode`: Light-mode marker file for older Omarchy versions.
 - `backgrounds/1-treehome.jpg`: Bundled 2720x1530 dawn treehouse wallpaper.
-- `backgrounds/intros/1-treehome.mp4`: 5.2-second dawn-mist boot and theme-switch intro (2560x1440, 24 fps, H.264).
 - `preview.png` and `previews/`: Live desktop, palette, and animated WebP intro previews.
 
 ---
