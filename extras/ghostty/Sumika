@@ -1,6 +1,6 @@
-# Sumika (機械の栖): 0xWulf Canonical Light Teal Theme for Ghostty
-# Built on the 0xWulf teal palette (#14B8A6 / #0D9488 / #0F766E / #99F6E4 / #134E4A)
-# harmonized with Sumika's dawn-mist surfaces and sunrise-amber accents.
+# Sumika (機械の栖): Standalone Dawn-Mist Light Theme for Ghostty
+# Harmonized 1:1 with Sumika's warm dawn-mist surfaces (#F0EBE6), morning indigo ink (#212638),
+# sunrise-amber accents (#944900), and dewy meadow highlights.
 #
 # Install:
 #   mkdir -p ~/.config/ghostty/themes
@@ -9,27 +9,29 @@
 # Activate in ~/.config/ghostty/config:
 #   theme = Sumika
 
-background = #ECF6F5
-foreground = #132428
-cursor-color = #0D9488
-cursor-text = #F0FDFA
-selection-background = #99F6E4
-selection-foreground = #132428
+background = #F0EBE6
+foreground = #212638
+cursor-color = #944900
+cursor-text = #F7F4F0
+selection-background = #D8CCBE
+selection-foreground = #161A28
 
-# ANSI palette (canonical 0xWulf light-mode teal tokens + Sumika dawn accents)
-palette = 0=#132428
-palette = 1=#B83A54
-palette = 2=#1B7A62
-palette = 3=#A8520A
-palette = 4=#1D5E9C
-palette = 5=#7A35C7
-palette = 6=#0F766E
-palette = 7=#4A6668
-palette = 8=#134E4A
-palette = 9=#CF4765
-palette = 10=#158A6C
-palette = 11=#C26A18
-palette = 12=#2563EB
-palette = 13=#9333EA
-palette = 14=#0D9488
-palette = 15=#5E7B7D
+# Normal colors (0-7)
+palette = 0=#212638
+palette = 1=#B0324E
+palette = 2=#256D49
+palette = 3=#8D4E06
+palette = 4=#2753B8
+palette = 5=#7C32B8
+palette = 6=#0A6B7D
+palette = 7=#E4DDD6
+
+# Bright colors (8-15)
+palette = 8=#565E73
+palette = 9=#CC4563
+palette = 10=#33875C
+palette = 11=#A8610F
+palette = 12=#3A6AD6
+palette = 13=#944AD1
+palette = 14=#118499
+palette = 15=#F7F4F0

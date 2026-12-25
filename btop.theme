@@ -2,43 +2,43 @@
 # Dawn sky blues, sunrise golds, and dewy meadow greens on airy morning mist.
 
 # Main background
-theme[main_bg]="#f3f5fa"
+theme[main_bg]="#f0ebe6"
 
 # Main text color
-theme[main_fg]="#1e2538"
+theme[main_fg]="#212638"
 
 # Title color for boxes
-theme[title]="#1e2538"
+theme[title]="#212638"
 
 # Highlight color for keyboard shortcuts
-theme[hi_fg]="#ac5a01"
+theme[hi_fg]="#944900"
 
 # Background color of selected item in processes box
-theme[selected_bg]="#fdf2e2"
+theme[selected_bg]="#d8ccbe"
 
 # Foreground color of selected item in processes box
-theme[selected_fg]="#ac5a01"
+theme[selected_fg]="#161a28"
 
 # Color of inactive/disabled text
-theme[inactive_fg]="#5c677d"
+theme[inactive_fg]="#565e73"
 
 # Color of text appearing on top of graphs
-theme[graph_text]="#2b3346"
+theme[graph_text]="#343b52"
 
 # Background color of the percentage meters
-theme[meter_bg]="#e4e8f0"
+theme[meter_bg]="#e4ddd6"
 
 # Misc colors for processes box
-theme[proc_misc]="#037a8f"
+theme[proc_misc]="#0a6b7d"
 
 # CPU, Memory, Network, Proc box outline colors
-theme[cpu_box]="#2563eb"
-theme[mem_box]="#2b7a6c"
-theme[net_box]="#037a8f"
-theme[proc_box]="#c26a18"
+theme[cpu_box]="#2753b8"
+theme[mem_box]="#256d49"
+theme[net_box]="#0a6b7d"
+theme[proc_box]="#944900"
 
 # Box divider line and small boxes line color
-theme[div_line]="#cbd5e1"
+theme[div_line]="#c7bfb7"
 
 # Temperature graph color (Dewy Sage -> Sunrise Gold -> Morning Blush)
 theme[temp_start]="#2b7a6c"
@@ -86,11 +86,11 @@ theme[process_mid]="#2563eb"
 theme[process_end]="#c26a18"
 
 # Graph gradient colors (dawn mist to deep morning indigo)
-theme[gradient_color_0]="#f3f5fa"
-theme[gradient_color_1]="#e4e8f0"
-theme[gradient_color_2]="#cbd5e1"
-theme[gradient_color_3]="#5c677d"
-theme[gradient_color_4]="#2b3346"
-theme[gradient_color_5]="#1e2538"
-theme[gradient_color_6]="#2563eb"
-theme[gradient_color_7]="#c26a18"
+theme[gradient_color_0]="#f0ebe6"
+theme[gradient_color_1]="#e4ddd6"
+theme[gradient_color_2]="#c7bfb7"
+theme[gradient_color_3]="#565e73"
+theme[gradient_color_4]="#343b52"
+theme[gradient_color_5]="#212638"
+theme[gradient_color_6]="#2753b8"
+theme[gradient_color_7]="#944900"

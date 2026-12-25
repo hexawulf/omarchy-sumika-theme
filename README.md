@@ -22,9 +22,13 @@ Now every day starts the same way. The little robot stands by the water while ea
 
 ## Screenshots
 
-| Live desktop (Neovim, btop, and the Sumika Fastfetch theme in Ghostty) | Palette and contrast preview (`omarchy agent look`) |
+| Live desktop (Neovim, btop, and the Sumika Fastfetch theme in Ghostty) | Ghostty ANSI & coding view |
 |---|---|
-| ![Sumika live desktop](previews/desktop.jpg) | ![Sumika palette preview](previews/palette.png) |
+| ![Sumika live desktop](previews/desktop.jpg) | ![Sumika Ghostty coding view](previews/ghostty-coding.png) |
+
+| Tiled workflow, menu & notification | Palette card |
+|---|---|
+| ![Sumika tiled workflow](previews/workflow-tiled.png) | ![Sumika palette card](previews/palette.png) |
 
 ### Boot and theme-switch intro
 
@@ -82,7 +86,7 @@ This repository includes an optional standalone Ghostty theme at [`extras/ghostt
 
 It lives under `extras/ghostty/` rather than the repository root because `omarchy theme install` strips top-level terminal configs and generates `ghostty.conf` from `colors.toml`. That path avoids install warnings and lets you opt in when you want a teal-tinted Ghostty palette alongside the desktop theme.
 
-The Ghostty theme uses the 0xWulf canonical teal palette (`#14B8A6`, `#0D9488`, `#0F766E`, `#99F6E4`, `#134E4A`) paired with Sumika's dawn accents on a soft teal-mist canvas (`#ECF6F5`).
+The Ghostty theme matches `colors.toml` 1:1 on the warm dawn-mist pearl canvas (`#F0EBE6`) with deep morning-indigo ink (`#212638`), sunrise-amber cursor (`#944900`), and warm linen selection (`#D8CCBE`).
 
 ### Install the Ghostty theme
 
@@ -99,20 +103,20 @@ theme = Sumika
 
 If your `~/.config/ghostty/config` loads Omarchy dynamic terminal theming, comment out the `config-file = ?"~/.local/state/omarchy/current/theme/ghostty.conf"` line so your static theme wins.
 
-### Ghostty light teal highlights
+### Ghostty dawn-mist highlights
 
-| Key | Role | Hex | OKLCH | Contrast on `#ECF6F5` |
+| Key | Role | Hex | OKLCH | Contrast on `#F0EBE6` |
 |---|---|---|---|---|
-| `background` | Light teal dawn mist | `#ECF6F5` | `oklch(0.965 0.0107 189.8)` | 1.00:1 |
-| `foreground` | Deep slate-teal ink | `#132428` | `oklch(0.247 0.0239 214.3)` | 14.55:1 |
-| `cursor-color` | Canonical light-mode primary teal (`teal-600`) | `#0D9488` | `oklch(0.600 0.1038 184.7)` | 3.40:1 |
-| `cursor-text` | Pale mist cursor glyph (`teal-50`) | `#F0FDFA` | `oklch(0.984 0.0142 180.7)` | 1.06:1 |
-| `selection-background` | Canonical light selection (`teal-200`) | `#99F6E4` | `oklch(0.910 0.0927 180.4)` | 1.14:1 |
-| `palette = 6` | Deep teal cyan (`teal-700`) | `#0F766E` | `oklch(0.511 0.0861 186.4)` | 4.97:1 |
-| `palette = 8` | Bright black (`teal-900`) | `#134E4A` | `oklch(0.386 0.0590 188.4)` | 8.60:1 |
-| `palette = 14` | Bright cyan (`teal-600`) | `#0D9488` | `oklch(0.600 0.1038 184.7)` | 3.40:1 |
+| `background` | Warm dawn-mist pearl | `#F0EBE6` | `oklch(0.943 0.0086 67.7)` | 1.00:1 |
+| `foreground` | Deep morning indigo | `#212638` | `oklch(0.272 0.0343 272.0)` | 12.67:1 |
+| `cursor-color` | Deep sunrise amber | `#944900` | `oklch(0.490 0.1228 54.0)` | 5.52:1 |
+| `cursor-text` | Sunlit cloud paper | `#F7F4F0` | `oklch(0.968 0.0062 75.4)` | 1.08:1 |
+| `selection-background` | Warm mist linen wash | `#D8CCBE` | `oklch(0.851 0.0233 71.8)` | 1.33:1 |
+| `palette = 6` | Misty cyan | `#0A6B7D` | `oklch(0.487 0.0836 215.1)` | 5.20:1 |
+| `palette = 8` | Misty slate | `#565E73` | `oklch(0.483 0.0353 268.7)` | 5.47:1 |
+| `palette = 14` | Bright misty cyan | `#118499` | `oklch(0.565 0.0963 214.6)` | 3.71:1 |
 
-Every normal ANSI ink (slots `0` through `7`) clears WCAG AA (4.5:1) on `#ECF6F5`. Selected text (`#132428` on `#99F6E4`) reaches 12.71:1 contrast.
+Every normal ANSI ink (slots `1` through `6`) clears 5.20:1 contrast on `#F0EBE6`. Selected text (`#161A28` on `#D8CCBE`) reaches 10.97:1 contrast.
 
 ---
 
@@ -163,52 +167,51 @@ To go back to the full layout, run the same command without `--compact`.
 
 ## Palette reference (OKLCH and hex)
 
-We calibrated every surface, ink, and accent in OKLCH against `backgrounds/1-treehome.jpg`. Primary text (`#1e2538`) reaches 13.98:1 WCAG contrast on the main background (`#f3f5fa`), and muted text (`#5c677d`) clears 5.22:1.
+We calibrated every surface, ink, and accent in OKLCH against `backgrounds/1-treehome.jpg`. Primary text (`#212638`) reaches 12.67:1 WCAG AAA contrast on the warm dawn-mist canvas (`#f0ebe6`), muted text (`#565e73`) clears 5.47:1, and every normal ANSI hue clears 5.20:1.
 
 ### Base, surfaces, and borders
 
 | Token | Role | Hex | OKLCH |
 |---|---|---|---|
-| `background` | Primary surface (windows, terminal, menus) | `#f3f5fa` | `oklch(0.970 0.0070 268.5)` |
-| `bar.background` | Frosted top bar (`0.85` alpha in `shell.toml`) | `#edeff4` | `oklch(0.953 0.0068 264.5)` |
-| `lighter_background` | Elevated cards, tooltips, inputs | `#f8f9fb` | `oklch(0.982 0.0029 264.5)` |
-| `dark_background` | Secondary / unfocused window surface | `#e4e8f0` | `oklch(0.930 0.0116 264.5)` |
-| `darker_background` | Recessed tracks and deeper mist | `#d8dee9` | `oklch(0.899 0.0164 262.7)` |
-| `selection` | Active / selected highlight (warm apricot) | `#fdf2e2` | `oklch(0.965 0.0242 77.5)` |
+| `background` | Primary surface (warm dawn-mist pearl) | `#f0ebe6` | `oklch(0.943 0.0086 67.7)` |
+| `bar.background` / `dark_background` | Frosted top bar and secondary surface | `#e4ddd6` | `oklch(0.901 0.0122 67.7)` |
+| `lighter_background` | Elevated cards, tooltips, inputs | `#f7f4f0` | `oklch(0.968 0.0062 75.4)` |
+| `darker_background` | Recessed tracks and deeper mist | `#d6cec6` | `oklch(0.856 0.0141 67.6)` |
+| `selection` | Active / selected highlight (warm mist linen) | `#d8ccbe` | `oklch(0.851 0.0233 71.8)` |
 | `hyprland_active_border` | Active border gradient (Sunrise Gold to Misty Teal) | `#e28743` to `#4a90a4` | `oklch(0.715 0.1302 54.4)` to `oklch(0.619 0.0725 215.7)` |
-| `hyprland_inactive_border` | Inactive border (soft misty slate) | `#cbd5e1` | `oklch(0.869 0.0198 252.9)` |
+| `hyprland_inactive_border` | Inactive border (soft warm stone) | `#c7bfb7` | `oklch(0.809 0.0145 67.5)` |
 
 ### Typography and accents
 
 | Token | Role | Hex | OKLCH | Contrast on `background` |
 |---|---|---|---|---|
-| `foreground` | Primary ink (deep morning indigo) | `#1e2538` | `oklch(0.267 0.0371 268.3)` | 13.98:1 |
-| `bright_foreground` | High-emphasis ink | `#121726` | `oklch(0.208 0.0309 269.5)` | 16.37:1 |
-| `light_foreground` | Secondary body ink | `#2b3346` | `oklch(0.322 0.0358 266.7)` | 11.57:1 |
-| `muted` / `dark_foreground` | Muted labels, comments, metadata | `#5c677d` | `oklch(0.513 0.0375 264.2)` | 5.22:1 |
-| `accent` / `orange` | Primary accent (deep sunrise orange) | `#ac5a01` | `oklch(0.555 0.1345 56.5)` | 4.57:1 |
-| `icon_mark` | App icon accent (mist teal) | `#0d9488` | `oklch(0.600 0.1038 184.7)` | 3.43:1 |
+| `foreground` | Primary ink (deep morning indigo) | `#212638` | `oklch(0.272 0.0343 272.0)` | 12.67:1 |
+| `bright_foreground` | High-emphasis ink | `#161a28` | `oklch(0.221 0.0282 271.7)` | 14.62:1 |
+| `light_foreground` | Secondary body ink | `#343b52` | `oklch(0.356 0.0412 271.1)` | 9.36:1 |
+| `muted` / `dark_foreground` | Muted labels, comments, metadata | `#565e73` | `oklch(0.483 0.0353 268.7)` | 5.47:1 |
+| `accent` / `orange` | Primary accent (deep sunrise amber) | `#944900` | `oklch(0.490 0.1228 54.0)` | 5.52:1 |
+| `icon_mark` / `cyan` | App icon accent (mist teal) | `#0a6b7d` | `oklch(0.487 0.0836 215.1)` | 5.20:1 |
 
 ### Terminal ANSI 16-color scheme
 
 | Slot | Name | Hex | OKLCH |
 |---|---|---|---|
-| Black (`0`) | Deep slate | `#2b3346` | `oklch(0.322 0.0358 266.7)` |
-| Bright Black (`8`) | Misty slate | `#5c677d` | `oklch(0.513 0.0375 264.2)` |
-| Red (`1`) | Morning blush | `#c1425e` | `oklch(0.564 0.1626 10.8)` |
-| Bright Red (`9`) | Warm rose | `#e05a79` | `oklch(0.648 0.1685 8.9)` |
-| Green (`2`) | Dewy meadow sage | `#2b7a6c` | `oklch(0.527 0.0796 179.2)` |
-| Bright Green (`10`) | Bright sage | `#3a9c8b` | `oklch(0.631 0.0945 179.6)` |
-| Yellow (`3`) | Warm sunrise gold | `#b45309` | `oklch(0.555 0.1455 49.0)` |
-| Bright Yellow (`11`) | Golden amber | `#d47402` | `oklch(0.654 0.1552 58.5)` |
-| Blue (`4`) | Sky dawn blue | `#2563eb` | `oklch(0.546 0.2152 262.9)` |
-| Bright Blue (`12`) | Clear sky blue | `#3b82f6` | `oklch(0.623 0.1880 259.8)` |
-| Magenta (`5`) | Dusky heather violet | `#9333ea` | `oklch(0.558 0.2525 302.3)` |
-| Bright Magenta (`13`) | Soft heather | `#a855f7` | `oklch(0.627 0.2325 303.9)` |
-| Cyan (`6`) | Misty cyan | `#037a8f` | `oklch(0.534 0.0939 215.4)` |
-| Bright Cyan (`14`) | Bright misty cyan | `#0399ae` | `oklch(0.627 0.1087 211.8)` |
-| White (`7`) | Morning cloud | `#f8fafc` | `oklch(0.984 0.0035 247.9)` |
-| Bright White (`15`) | Pure dawn | `#ffffff` | `oklch(1.000 0.0000 0.0)` |
+| Black (`0`) | Deep morning indigo | `#212638` | `oklch(0.272 0.0343 272.0)` |
+| Bright Black (`8`) | Misty slate | `#565e73` | `oklch(0.483 0.0353 268.7)` |
+| Red (`1`) | Morning blush | `#b0324e` | `oklch(0.515 0.1620 12.1)` |
+| Bright Red (`9`) | Warm rose | `#cc4563` | `oklch(0.586 0.1709 10.8)` |
+| Green (`2`) | Dewy meadow sage | `#256d49` | `oklch(0.480 0.0925 158.0)` |
+| Bright Green (`10`) | Bright sage | `#33875c` | `oklch(0.560 0.1057 157.8)` |
+| Yellow (`3`) | Warm sunrise gold | `#8d4e06` | `oklch(0.489 0.1121 60.0)` |
+| Bright Yellow (`11`) | Golden amber | `#a8610f` | `oklch(0.562 0.1249 61.5)` |
+| Blue (`4`) | Sky dawn blue | `#2753b8` | `oklch(0.473 0.1674 263.5)` |
+| Bright Blue (`12`) | Clear sky blue | `#3a6ad6` | `oklch(0.551 0.1744 263.6)` |
+| Magenta (`5`) | Dusky heather violet | `#7c32b8` | `oklch(0.489 0.2002 305.2)` |
+| Bright Magenta (`13`) | Soft heather | `#944ad1` | `oklch(0.565 0.2021 306.1)` |
+| Cyan (`6`) | Misty cyan | `#0a6b7d` | `oklch(0.487 0.0836 215.1)` |
+| Bright Cyan (`14`) | Bright misty cyan | `#118499` | `oklch(0.565 0.0963 214.6)` |
+| White (`7`) | Frosted dawn bar | `#e4ddd6` | `oklch(0.901 0.0122 67.7)` |
+| Bright White (`15`) | Sunlit cloud paper | `#f7f4f0` | `oklch(0.968 0.0062 75.4)` |
 
 ---
 

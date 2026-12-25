@@ -1,42 +1,44 @@
 # Sumika (機械の栖 — Kikai no Sumika, "Home for My Robot")
-# Airy dawn-mist light theme calibrated in OKLCH from treehome.jpg:
+# Warm dawn-mist light theme calibrated in OKLCH from treehome.jpg:
 # early sunrise apricot, misty meadow sky, weathered timber, and dewy teal.
 mode = "light"
 
-accent = "#ac5a01"
-selection = "#fdf2e2"
-selection_foreground = "#1e2538"
-muted = "#5c677d"
+accent = "#944900"
+selection = "#d8ccbe"
+selection_foreground = "#161a28"
+muted = "#565e73"
 
 # Active border: subtle dual gradient from Sunrise Gold to Misty Cyan/Teal.
 hyprland_active_border = "rgba(e28743ee) rgba(4a90a4ee) 45deg"
-hyprland_inactive_border = "rgba(cbd5e1cc)"
+hyprland_inactive_border = "rgba(c7bfb7cc)"
 
-background = "#f3f5fa"
-dark_background = "#e4e8f0"
-darker_background = "#d8dee9"
-lighter_background = "#f8f9fb"
+background = "#f0ebe6"
+dark_background = "#e4ddd6"
+darker_background = "#d6cec6"
+lighter_background = "#f7f4f0"
 
-foreground = "#1e2538"
-dark_foreground = "#5c677d"
-light_foreground = "#2b3346"
-bright_foreground = "#121726"
+foreground = "#212638"
+dark_foreground = "#565e73"
+light_foreground = "#343b52"
+bright_foreground = "#161a28"
 
-red = "#c1425e"
-yellow = "#b45309"
-orange = "#ac5a01"
-green = "#2b7a6c"
-cyan = "#037a8f"
-blue = "#2563eb"
-magenta = "#9333ea"
-brown = "#8a4b1f"
+red = "#b0324e"
+yellow = "#8d4e06"
+orange = "#944900"
+green = "#256d49"
+cyan = "#0a6b7d"
+blue = "#2753b8"
+magenta = "#7c32b8"
+brown = "#754424"
 
-bright_red = "#e05a79"
-bright_yellow = "#d47402"
-bright_green = "#3a9c8b"
-bright_cyan = "#0399ae"
-bright_blue = "#3b82f6"
-bright_magenta = "#a855f7"
+bright_red = "#cc4563"
+bright_yellow = "#a8610f"
+bright_green = "#33875c"
+bright_cyan = "#118499"
+bright_blue = "#3a6ad6"
+bright_magenta = "#944ad1"
 
 # Dewy teal accent for Omarchy app icon marks.
-icon_mark = "#0d9488"
+icon_mark = "#0a6b7d"
+splash_accent = "#944900"
+splash_foreground = "#212638"
