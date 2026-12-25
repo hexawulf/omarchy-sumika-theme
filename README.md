@@ -145,6 +145,20 @@ ln -s ~/.config/fastfetch/themes/sumika/config.jsonc ~/.config/fastfetch/config.
 
 To switch the layout with the theme, use `fastfetch-theme.sh` from [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras) instead of these steps.
 
+### Compact layout for small screens
+
+The compact layout needs only 61 columns and 18 rows. It fits half of a 1366x768 laptop screen.
+
+![Sumika compact Fastfetch layout](previews/fastfetch-compact.png)
+
+```bash
+git clone https://github.com/hexawulf/omarchy-theme-extras.git
+cd omarchy-theme-extras
+./fastfetch-theme.sh install sumika --compact
+```
+
+To go back to the full layout, run the same command without `--compact`.
+
 ---
 
 ## Palette reference (OKLCH and hex)
@@ -207,7 +221,7 @@ This theme targets Omarchy 4.x and contains no executable install code.
 - `btop.theme`: Light system monitor palette with dawn sky blues, sunrise golds, and meadow greens for CPU, memory, network, and disk graphs.
 - `chromium.theme`: Browser frame color that matches the top bar.
 - `extras/ghostty/Sumika`: Standalone light teal Ghostty theme based on the 0xWulf canonical teal palette.
-- `extras/fastfetch/`: Fastfetch layout (`config.jsonc`) and robot-and-treehouse pixel art (`logo.txt`).
+- `extras/fastfetch/`: Fastfetch layout (`config.jsonc`) and robot-and-treehouse pixel art (`logo.txt`), and a compact version of both (`config-compact.jsonc`, `logo-compact.txt`).
 - `light.mode`: Light-mode marker file for older Omarchy versions.
 - `backgrounds/1-treehome.jpg`: Bundled 2720x1530 dawn treehouse wallpaper.
 - `backgrounds/intros/1-treehome.mp4`: 5.2-second dawn-mist boot and theme-switch intro (2560x1440, 24 fps, H.264).
