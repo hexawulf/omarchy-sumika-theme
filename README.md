@@ -30,11 +30,37 @@ Now every day starts the same way. The little robot stands by the water while ea
 |---|---|
 | ![Sumika tiled workflow](previews/workflow-tiled.png) | ![Sumika palette card](previews/palette.png) |
 
-### Boot and theme-switch intro
+### Intro
 
-Omarchy 4.5 and newer play [`backgrounds/intros/1-treehome.mp4`](backgrounds/intros/1-treehome.mp4) automatically at login or when you switch to **sumika**. Morning mist drifts over the pond and clears into the static wallpaper. Select the preview below for the full 2560x1440 video.
+[![The little robot walks through the dawn grass to the pond edge](previews/intro-treehome.webp)](backgrounds/intros/1-treehome.mp4)
 
-[![Sumika dawn-mist intro preview](previews/intro-treehome.webp)](backgrounds/intros/1-treehome.mp4)
+The misty meadow sits empty at sunrise. Then the little robot enters from the lower-left tall grass, walks toward the glowing oak treehouse, and slows to a stop halfway at the near edge of the pond. Omarchy 4.5 and newer play [`backgrounds/intros/1-treehome.mp4`](backgrounds/intros/1-treehome.mp4) once at login or when you switch to **sumika**. The video is 3840x2160 and 8.7 seconds long.
+
+### Animated wallpaper
+
+[![Morning mist drifts over the pond while the robot tilts its head toward the treehouse](previews/loop-treehome.webp)](backgrounds/loops/1-treehome.mp4)
+
+After the intro, the robot stands quietly at the water's edge. Low white mist drifts across the pond, ripples shimmer over the reflection, tall grass sways in the dawn breeze, and the robot tilts its head gently up toward the warm treehouse windows before settling back to its starting pose. The loop is 3840x2160 and 8 seconds long. Neither video has sound. You can [turn the animated wallpaper off or on](#turn-the-animated-wallpaper-on-or-off) with one command.
+
+## Turn the animated wallpaper on or off
+
+Copy one of these commands into a terminal. You do not need to download anything first.
+
+**Off** (show the still wallpaper):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s off
+```
+
+**On** (play the animated wallpaper again):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s on
+```
+
+The switch works for every Omarchy theme with an animated wallpaper. It stays set after a restart, a theme change, or a theme update. The intro still plays once.
+
+**Power use:** The animated wallpaper plays all the time, like the ones in the stock Omarchy themes. It stops behind a fullscreen window. On a desktop with a GeForce RTX 2080 Ti, the graphics card used about 90 W with the animation and about 50 W with the still wallpaper. Other graphics cards can differ. The [Omarchy manual](https://github.com/omacom/omarchy/blob/HEAD/manual/40-backgrounds.md) says that laptops on battery show the still wallpaper.
 
 ---
 
@@ -227,8 +253,9 @@ This theme targets Omarchy 4.x and contains no executable install code.
 - `extras/fastfetch/`: Fastfetch layout (`config.jsonc`) and robot-and-treehouse pixel art (`logo.txt`), and a compact version of both (`config-compact.jsonc`, `logo-compact.txt`).
 - `light.mode`: Light-mode marker file for older Omarchy versions.
 - `backgrounds/1-treehome.jpg`: Bundled 2720x1530 dawn treehouse wallpaper.
-- `backgrounds/intros/1-treehome.mp4`: 5.2-second dawn-mist boot and theme-switch intro (2560x1440, 24 fps, H.264).
-- `preview.png` and `previews/`: Live desktop, palette, and animated WebP intro previews.
+- `backgrounds/intros/1-treehome.mp4`: 8.7-second walk-in intro for login and theme switch (3840x2160, 24 fps, H.264).
+- `backgrounds/loops/1-treehome.mp4`: 8-second seamless animated wallpaper (3840x2160, 24 fps, H.264).
+- `preview.png` and `previews/`: Live desktop, palette card, coding/tiled views, and animated WebP previews of the intro and the loop.
 
 ---
 
@@ -236,3 +263,5 @@ This theme targets Omarchy 4.x and contains no executable install code.
 
 Created by **Erling Wulf Weinreich (0xWulf)** (`dev@0xwulf.dev`).  
 Licensed under the [MIT License](LICENSE).
+
+Google Veo 3.1 made the movement of the intro and the animated wallpaper at 1080p. The videos are enlarged to 4K with Lanczos scaling and composited against the original wallpaper.
